@@ -1,0 +1,13 @@
+uploads/
+cache/
+upgrade/
+ai1wm-backups/
+wflogs/
+themes/*/node_modules/
+plugins/*/node_modules/
+vendor/
+*.log
+*.sql
+*.sqlite
+.DS_Store
+.env

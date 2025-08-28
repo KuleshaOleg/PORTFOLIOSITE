@@ -1,0 +1,37 @@
+/* Тестовий стиль — щоб перевірити, що дочірня активна */
+:root { --lp-child-ready: 1; }
+/* Напр.: .site-title { letter-spacing: .02em; } */
+
+/* ——— Прибрати перемикач теми й соцблок, щоб не займали правий край ——— */
+.button-dark-mode,
+.header_social {
+  display: none !important;
+}
+
+/* хедер на всю ширину без внутрішніх відступів bootstrap */
+.header .container-xl,
+.header .row,
+.header .col-12 { max-width:100% !important; width:100% !important; padding:0 !important; margin:0 !important; }
+.header .row { --bs-gutter-x:0 !important; }
+
+/* лого зліва, меню справа з відступами */
+.header_inner { display:flex !important; align-items:center !important; justify-content:space-between !important; padding:0 60px !important; }
+
+/* меню вправо */
+.header_inner > *:first-child { margin-right:auto !important; } /* блок з логотипом */
+.header__menu { margin-left:auto !important; margin-right:0 !important; justify-content:flex-end !important; }
+
+/* прибрати утиліти, що центрують меню */
+@media (min-width:992px){
+  .header__menu.mx-lg-auto { margin-left:auto !important; margin-right:0 !important; }
+}
+
+/* зробити список горизонтальним */
+.header__menu ul { display:flex !important; gap:24px; margin:0 !important; padding:0 !important; list-style:none; }
+
+/* прибрати перемикач теми та соц. блок справа */
+.button-dark-mode,
+.header_social { display:none !important; }
+
+/* на крайній випадок: прибрати останній елемент після меню (якщо це місяць) */
+.header__menu + * { display:none !important; }
